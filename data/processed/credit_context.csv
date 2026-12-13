@@ -1,0 +1,15 @@
+as_of_date,item,value,unit,source_doc,page,notes
+2025-12-31,moodys_rating,Ba1,,2025 Annual Report.pdf,100,one notch below investment grade
+2025-12-31,sp_rating,BB+,,2025 Annual Report.pdf,100,one notch below investment grade
+2025-12-31,liquidity_policy_min,10,%,2025 Annual Report.pdf,102,percentage of revenue
+2025-12-31,avg_cost_of_borrowing,4.32,%,2025 Annual Report.pdf,102,
+2025-12-31,avg_interest_fixing_term,13,months,2025 Annual Report.pdf,102,
+2025-12-31,interest_rate_sensitivity_plus_1pct,-65,SEK_m,2025 Annual Report.pdf,102,"effect on finance net, after +1% market rates"
+2025-12-31,avg_remaining_maturity_debt,3.2,years,2025 Annual Report.pdf,100,
+2025-12-31,share_debt_maturing_within_12m,8,%,2025 Annual Report.pdf,100,percentage of total debt
+2025-12-31,rcf_1,500,EUR_m,2025 Annual Report.pdf,100,updated maturity in 2028
+2025-12-31,rcf_2,1500,EUR_m,2025 Annual Report.pdf,100,updated maturity in 2030
+2025-12-31,covenants,,,2025 Annual Report.pdf,100,"EBITDA / net debt based, quarterly test, thresholds not disclosed"
+2025-12-31,policy_max_debt_maturing_12m,25,%,2025 Annual Report.pdf,100,debt maturing in next 12 months should not exceed 25% of total debt
+2026-09-30,liquidity_total,55,SEK_bn,2026 Third Quarter Report.pdf,12,"rounded to 0.1 bn, from text not table"
+2026-09-30,undrawn_facilities,22.7,SEK_bn,2026 Third Quarter Report.pdf,12,"rounded to 0.1 bn, from text not table"

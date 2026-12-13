@@ -1,0 +1,29 @@
+as_of_date,item,maturity_bucket,amount,basis,source_doc,page,notes
+2025-12-31,"Liabilities to credit institutions, non-current",<3m,0,contractual_undiscounted,2025 Annual Report.pdf,101,
+2025-12-31,Non-current bonds,<3m,0,contractual_undiscounted,2025 Annual Report.pdf,101,
+2025-12-31,Other non-current interest-bearing liabilities,<3m,0,contractual_undiscounted,2025 Annual Report.pdf,101,
+2025-12-31,"Liabilities to credit institutions, current",<3m,67,contractual_undiscounted,2025 Annual Report.pdf,101,
+2025-12-31,Current bonds,<3m,1500,contractual_undiscounted,2025 Annual Report.pdf,101,
+2025-12-31,"Other interest-bearing liabilities, current",<3m,8245,contractual_undiscounted,2025 Annual Report.pdf,101,"includes buyback obligations, see p97 footnote 4; not comparable to BS row"
+2025-12-31,"Liabilities to credit institutions, non-current",3m-1y,0,contractual_undiscounted,2025 Annual Report.pdf,101,
+2025-12-31,Non-current bonds,3m-1y,0,contractual_undiscounted,2025 Annual Report.pdf,101,
+2025-12-31,Other non-current interest-bearing liabilities,3m-1y,0,contractual_undiscounted,2025 Annual Report.pdf,101,
+2025-12-31,"Liabilities to credit institutions, current",3m-1y,855,contractual_undiscounted,2025 Annual Report.pdf,101,
+2025-12-31,Current bonds,3m-1y,0,contractual_undiscounted,2025 Annual Report.pdf,101,
+2025-12-31,"Other interest-bearing liabilities, current",3m-1y,8692,contractual_undiscounted,2025 Annual Report.pdf,101,"includes buyback obligations, see p97 footnote 4; not comparable to BS row"
+2025-12-31,"Liabilities to credit institutions, non-current",1-5y,4301,contractual_undiscounted,2025 Annual Report.pdf,101,
+2025-12-31,Non-current bonds,1-5y,21599,contractual_undiscounted,2025 Annual Report.pdf,101,
+2025-12-31,Other non-current interest-bearing liabilities,1-5y,9265,contractual_undiscounted,2025 Annual Report.pdf,101,"includes buyback obligations, see p97 footnote 4; not comparable to BS row"
+2025-12-31,"Liabilities to credit institutions, current",1-5y,0,contractual_undiscounted,2025 Annual Report.pdf,101,
+2025-12-31,Current bonds,1-5y,0,contractual_undiscounted,2025 Annual Report.pdf,101,
+2025-12-31,"Other interest-bearing liabilities, current",1-5y,0,contractual_undiscounted,2025 Annual Report.pdf,101,
+2025-12-31,"Liabilities to credit institutions, non-current",>5y,2422,contractual_undiscounted,2025 Annual Report.pdf,101,
+2025-12-31,Non-current bonds,>5y,46,contractual_undiscounted,2025 Annual Report.pdf,101,
+2025-12-31,Other non-current interest-bearing liabilities,>5y,2277,contractual_undiscounted,2025 Annual Report.pdf,101,"includes buyback obligations, see p97 footnote 4; not comparable to BS row"
+2025-12-31,"Liabilities to credit institutions, current",>5y,0,contractual_undiscounted,2025 Annual Report.pdf,101,
+2025-12-31,Current bonds,>5y,0,contractual_undiscounted,2025 Annual Report.pdf,101,
+2025-12-31,"Other interest-bearing liabilities, current",>5y,0,contractual_undiscounted,2025 Annual Report.pdf,101,
+2025-12-31,Undrawn committed credit facilities,<1y,1623,undrawn_committed_facility,2025 Annual Report.pdf,102,
+2025-12-31,Undrawn committed credit facilities,1-5y,21634,undrawn_committed_facility,2025 Annual Report.pdf,102,
+2025-12-31,Undrawn committed credit facilities,>5y,0,undrawn_committed_facility,2025 Annual Report.pdf,102,
+2025-12-31,Undrawn committed credit facilities total,,23257,undrawn_committed_facility,2025 Annual Report.pdf,102,"reported total, exclude when summing"
